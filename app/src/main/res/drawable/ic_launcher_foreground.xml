@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle rotated diamond geometric aura frame -->
+    <path
+        android:pathData="M54,28 L80,54 L54,80 L28,54 Z"
+        android:strokeWidth="1.1"
+        android:strokeColor="#55F2D27A"
+        android:fillColor="#0DFFFFFF" />
+
+    <!-- Main sculpted 4-point luxury metallic gold sparkle (smooth cubic curves) -->
+    <path android:pathData="M54,23 C55.5,41.5 66.5,52.5 85,54 C66.5,55.5 55.5,66.5 54,85 C52.5,66.5 41.5,55.5 23,54 C41.5,52.5 52.5,41.5 54,23 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="25"
+                android:endX="76"
+                android:endY="83"
+                android:type="linear">
+                <item android:color="#FFF7DC" android:offset="0.0" />
+                <item android:color="#F0C75E" android:offset="0.45" />
+                <item android:color="#C98E26" android:offset="0.82" />
+                <item android:color="#9C6613" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp luminous inner white core highlight -->
+    <path android:pathData="M54,39 C54.8,48.2 59.8,53.2 69,54 C59.8,54.8 54.8,59.8 54,69 C53.2,59.8 48.2,54.8 39,54 C48.2,53.2 53.2,48.2 54,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="44"
+                android:startY="40"
+                android:endX="64"
+                android:endY="68"
+                android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#E6FFF2C2" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper-right companion jewel star -->
+    <path android:pathData="M75.5,27.5 C76.1,32.2 78.8,34.9 83.5,35.5 C78.8,36.1 76.1,38.8 75.5,43.5 C74.9,38.8 72.2,36.1 67.5,35.5 C72.2,34.9 74.9,32.2 75.5,27.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="70"
+                android:startY="28"
+                android:endX="81"
+                android:endY="43"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#EBC058" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Lower-left delicate micro sparkle -->
+    <path
+        android:fillColor="#CCFFE9A8"
+        android:pathData="M33.5,69.5 C33.9,72.1 35.4,73.6 38,74 C35.4,74.4 33.9,75.9 33.5,78.5 C33.1,75.9 31.6,74.4 29,74 C31.6,73.6 33.1,72.1 33.5,69.5 Z" />
+</vector>
